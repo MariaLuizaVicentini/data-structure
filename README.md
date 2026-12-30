@@ -66,7 +66,29 @@ Cada diretório representa um assunto estudado e contem:
 
 ---
 
+## Extensões C/C++
+
+Extensão C/C++ (da Microsoft):
+- é o intérprete/tradutor visual. Ela ensina o VS Code a ler C++: pinta o código de cores, sugere autocompletar, aponta erro de sintaxe antes mesmo de rodar e liga o modo de debug (caçar bugs passo a passo).
+
+C++ Compile Run:
+- é o botão de atalho preguiçoso. C++ precisa ser compilado (virar um .exe ou binário) antes de abrir. Em vez de você digitar comandos chatos no terminal toda hora (g++ arquivo.cpp -o programa && ./programa), essa extensão automatiza isso com um clique.
+
+Mesmo com essas extensões, precisamos de um compilador de verdade por baixo dos panos. 
+Sem ele, o compile run não tem motor pra trabalhar. 
+
+No linux:
+
+```
+sudo apt update
+sudo apt install build-essential
+```
+
+
+---
+
 ## Curso utilizado para aprendizado
 
 Canal Do Youtube:
+
 - https://youtube.com/playlist?list=PLrOyM49ctTx_AMgNGQaic10qQJpTpXfn_&si=9IAmUjqfsBYByWUB
